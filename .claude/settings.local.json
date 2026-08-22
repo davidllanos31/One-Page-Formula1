@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "WebSearch",
+      "WebFetch(domain:www.skysports.com)",
+      "WebFetch(domain:www.f1-fansite.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "PowerShell(Start-Sleep -Seconds 3; Get-Content \"C:\\\\Users\\\\USUARIO\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-USUARIO-david-one-page\\\\d2f15b6a-5661-4231-a0c0-f4cb6b8adb05\\\\tasks\\\\bga2geoj0.output\" -Tail 10; \\(Invoke-WebRequest -Uri http://localhost:5173 -UseBasicParsing\\).StatusCode)",
+      "PowerShell(\\(Invoke-WebRequest -Uri http://localhost:5174 -UseBasicParsing\\).StatusCode; @\\(\"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"C:\\\\Program Files \\(x86\\)\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"$env:LOCALAPPDATA\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"C:\\\\Program Files \\(x86\\)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"\\) | ForEach-Object { if \\(Test-Path $_\\) { $_ } })",
+      "Bash(python -)",
+      "Bash(npm run *)",
+      "PowerShell(Start-Process \"http://localhost:5174/\")"
+    ]
+  }
+}
